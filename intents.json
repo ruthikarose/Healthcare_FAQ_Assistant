@@ -1,0 +1,789 @@
+{
+  "intents": [
+    {
+      "tag": "Cuts",
+      "patterns": [
+        "What to do if Cuts?",
+        "How to cure Cuts?",
+        "Which medicine to apply for Cuts?",
+        "what to apply on cuts?",
+        "Cuts"
+      ],
+      "responses": [
+        "Wash the cut properly to prevent infection and stop the bleeding by applying pressure for 1–2 minutes until bleeding stops.",
+        "Apply a thin layer of antiseptic or petroleum jelly to keep the wound moist.",
+        "Cover the cut with a clean, sterile bandage and change it if it gets wet or dirty.",
+        "See a doctor if the cut is deep, very dirty, or the edges are far apart."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Whats up"
+      ],
+      "responses": [
+        "Hi, I am your paramedic-style assistant. How can I help you today?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "cya",
+        "See you later",
+        "Goodbye",
+        "I am Leaving",
+        "Have a Good day",
+        "bye"
+      ],
+      "responses": [
+        "Sad to see you go :(",
+        "Talk to you later!",
+        "Goodbye! Take care of your health."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Abrasions",
+      "patterns": [
+        "how do you treat abrasions?",
+        "Do Abrasions cause scars?",
+        "Abrasions",
+        "what to do if abrasions?",
+        "Which medicine to apply for abrasions?",
+        "How to cure abrasions?"
+      ],
+      "responses": [
+        "Wash your hands, then gently clean the area with cool or lukewarm water and mild soap.",
+        "Remove visible dirt using clean tweezers if needed.",
+        "If it is not bleeding, you may leave it open or cover with a light dressing.",
+        "If it is bleeding, apply gentle pressure with a clean cloth and then cover with a thin layer of ointment and a bandage.",
+        "See a doctor if the wound is large, very dirty, or shows signs of infection like redness, warmth, or pus."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "stings",
+      "patterns": [
+        "How do you treat Sting?",
+        "Stings",
+        "What to do if you get a sting?",
+        "Which medicine to apply if sting?"
+      ],
+      "responses": [
+        "Remove any visible stinger as soon as possible, for example by scraping with a card.",
+        "Wash the area with soap and water.",
+        "Apply a cold pack wrapped in cloth for 10–20 minutes to reduce pain and swelling.",
+        "You may use an oral antihistamine or hydrocortisone cream for itching if you are not allergic to them.",
+        "Call emergency services if there is trouble breathing, swelling of the face or tongue, or dizziness."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Splinter",
+      "patterns": [
+        "How to remove Splinters",
+        "How to cure Splinters?",
+        "What to do if I have splinters?",
+        "How do you bring a splinter to the surface?"
+      ],
+      "responses": [
+        "Wash your hands and the area with soap and water.",
+        "If part of the splinter is above the skin, use clean tweezers to gently pull it out in the same direction it entered.",
+        "If the splinter is deep, soak the area in warm water with Epsom salts to help draw it out.",
+        "See a doctor if the splinter is large, near the eye, or the skin becomes very red or painful."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Sprains",
+      "patterns": [
+        "How do you treat a sprain?",
+        "what to do if i get a sprain?",
+        "Which cream to apply if i get a sprain?",
+        "Which medicine to apply if I get a sprain?"
+      ],
+      "responses": [
+        "Follow RICE: Rest the joint, Ice it for 15–20 minutes every 2–3 hours, Compress with an elastic bandage, and Elevate it above heart level.",
+        "Over-the-counter pain relievers such as ibuprofen or acetaminophen may help if you can safely take them.",
+        "Do not put weight on the injured joint if it is very painful or unstable.",
+        "See a doctor if you cannot move the joint, cannot bear weight, or if pain and swelling are severe."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Strains",
+      "patterns": [
+        "How do you treat a strain?",
+        "what to do if i get a strain?",
+        "Which cream to apply if i get a strain?",
+        "Which medicine to apply if I get a strain?",
+        "How do you diagnose a strain?",
+        "Is heat or ice better for a pulled muscle?"
+      ],
+      "responses": [
+        "Rest the injured muscle and avoid activities that cause pain.",
+        "Apply ice wrapped in a cloth for 15–20 minutes at a time during the first 24–48 hours.",
+        "After the first couple of days, gentle stretching and warm compresses may help if pain allows.",
+        "Use over-the-counter pain relievers if you can safely take them.",
+        "See a doctor if there is severe pain, swelling, or you cannot use the muscle."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Fever",
+      "patterns": [
+        "How do you treat a mild Fever?",
+        "what to do if i get a mild fever?",
+        "Which medicine to take if I get a mild fever?",
+        "fever"
+      ],
+      "responses": [
+        "Drink plenty of fluids to stay hydrated.",
+        "Wear light clothing and use a light blanket if you feel cold.",
+        "You may take acetaminophen or ibuprofen for fever if you can safely use them and follow the package directions.",
+        "See a doctor if the fever lasts more than a few days, is very high, or comes with trouble breathing, chest pain, confusion, or a stiff neck."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Nasal Congestion",
+      "patterns": [
+        "How do you treat nasal Congestion?",
+        "what to do if i get a nasal congestion?",
+        "Which medicine to take if I have a nasal congestion?",
+        "what to do if i have a blocked nose?",
+        "How do you treat a blocked nose?",
+        "How long does nasal congestion last?"
+      ],
+      "responses": [
+        "Drink plenty of fluids to help thin mucus.",
+        "Use a humidifier or inhale steam to keep nasal passages moist.",
+        "Saline nasal sprays or rinses can help clear mucus.",
+        "See a doctor if congestion lasts more than 1–2 weeks, is very painful, or comes with high fever or trouble breathing."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Cough",
+      "patterns": [
+        "How to cure cough?",
+        "How do you treat cough?",
+        "what to do if i get a cough?",
+        "Which medicine to take if I get cough?",
+        "How do you get rid of cough?"
+      ],
+      "responses": [
+        "Stay hydrated by drinking water, warm tea, or clear broths.",
+        "Honey in warm water or tea may soothe cough in adults and children over 1 year old.",
+        "Avoid smoking and secondhand smoke.",
+        "See a doctor or urgent care if the cough lasts more than a few weeks, is very painful, or comes with trouble breathing, chest pain, or coughing up blood."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Sore Throat",
+      "patterns": [
+        "How do you treat sore throat?",
+        "what to do if i get a sore throat?",
+        "Which medicine to take if I get a sore throat?",
+        "How to cure sore throat?"
+      ],
+      "responses": [
+        "Drink warm fluids such as tea with honey or clear broth.",
+        "Gargling with warm salt water may ease throat discomfort.",
+        "Use lozenges or throat sprays if recommended and safe for you.",
+        "See a doctor if the sore throat is severe, lasts more than a few days, or is paired with high fever, trouble swallowing, or trouble breathing."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Gastrointestinal problems",
+      "patterns": [
+        "How do you treat gas problems?",
+        "what to do if i have Gastrointestinal problems?",
+        "Which medicine to take if I get gas problem?",
+        "How to cure Gas problems?",
+        "bloating",
+        "gas in my stomach",
+        "my stomach feels bloated",
+        "discomfort in my stomach after eating"
+      ],
+      "responses": [
+        "Try eating smaller, lighter meals and avoid very spicy or greasy foods.",
+        "Sip water or clear fluids regularly to stay hydrated.",
+        "Gentle walking can sometimes help gas move through the intestines.",
+        "Seek medical care if you have severe or sudden pain, vomiting, blood in stool, or weight loss."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Skin problems",
+      "patterns": [
+        "How do you treat Skin problems?",
+        "what to do if i get a skin allergy?",
+        "Which medicine to take if I get a skin allergy?",
+        "How to cure skin allergy?"
+      ],
+      "responses": [
+        "Try to identify and avoid the substance that caused the reaction if you know it.",
+        "Cool compresses and gentle moisturizers may reduce itching and irritation.",
+        "Over-the-counter antihistamines or hydrocortisone cream may help mild rashes if safe for you.",
+        "Seek medical care immediately if there is swelling of the face or tongue, trouble breathing, or the rash is spreading rapidly or blistering."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Abdonominal Pain",
+      "patterns": [
+        "How do you treat Abdonominal Pain?",
+        "what to do if i get a Abdonominal Pain?",
+        "Which medicine to take if I get a Abdonominal Pain?",
+        "How to cure Abdonominal Pain?",
+        "I feel very heavy in my stomach",
+        "my stomach feels heavy",
+        "pain in my stomach",
+        "stomach pain",
+        "pain in my belly",
+        "discomfort in my abdomen"
+      ],
+      "responses": [
+        "Rest and avoid heavy meals for a while.",
+        "Drink sips of water or clear fluids if you can tolerate them.",
+        "Avoid alcohol and very spicy or greasy foods until you feel better.",
+        "Seek urgent medical care if you have severe pain, pain that suddenly worsens, vomiting blood, black or bloody stools, fever, chest pain, trouble breathing, or if you feel faint."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Bruises",
+      "patterns": [
+        "How do you treat Bruises?",
+        "what to do if i get a Bruise?",
+        "Which medicine to take if I get a Bruise?",
+        "How to cure Bruises?"
+      ],
+      "responses": [
+        "Apply a cold pack wrapped in a cloth for 10–20 minutes at a time during the first day.",
+        "Elevate the bruised area if possible to help reduce swelling.",
+        "Avoid heavy use of the injured area until pain improves.",
+        "See a doctor if bruises appear without obvious cause, are very large, or do not improve."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Broken Toe",
+      "patterns": [
+        "How do you treat a Broken Toe?",
+        "what to do if i get a Broken Toe?",
+        "Which medicine to take if I get a Broken Toe?",
+        "How to cure Broken Toe?"
+      ],
+      "responses": [
+        "Rest the foot and avoid putting weight on the injured toe.",
+        "Apply ice wrapped in cloth for 15–20 minutes at a time to reduce pain and swelling.",
+        "Elevate the foot when sitting or lying down.",
+        "Seek medical care to evaluate the fracture and to rule out more serious injury."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Choking",
+      "patterns": [
+        "How do you treat Choking?",
+        "what to do if i get a Choke?",
+        "Which medicine to take if I get Choked?",
+        "How to cure Choking?"
+      ],
+      "responses": [
+        "Encourage the person to cough forcefully if they can breathe and talk.",
+        "If the person cannot breathe, speak, or cough, call emergency services immediately.",
+        "Follow your local first-aid training for back blows and abdominal thrusts if you have been trained.",
+        "Do not perform blind finger sweeps inside the mouth."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Wound",
+      "patterns": [
+        "How do you treat a wound?",
+        "what to do if i get a Wound?",
+        "Which medicine to take if I get wounded?",
+        "How to cure a wound?"
+      ],
+      "responses": [
+        "Rinse the wound gently with clean water to remove dirt.",
+        "Apply gentle pressure with a clean cloth or bandage to stop bleeding.",
+        "Cover with a sterile bandage and keep the area clean and dry.",
+        "Seek medical care if the wound is deep, very dirty, or you have not had a tetanus shot in many years."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Diarrhea",
+      "patterns": [
+        "How do you treat Diarrhea?",
+        "what to do if i get Diarrhea?",
+        "Which medicine to take if I get Diarrhea?",
+        "How to cure Diarrhea?"
+      ],
+      "responses": [
+        "Drink clear fluids such as water, oral rehydration solutions, or broths in small, frequent sips.",
+        "Avoid dairy, very fatty, or very sugary foods until you feel better.",
+        "Seek medical care if diarrhea lasts more than 2 days, you have a high fever, see blood in your stool, or feel very weak or dizzy."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Frost bite",
+      "patterns": [
+        "How do you treat a Frost bite?",
+        "what to do if i get a Frost bite?",
+        "Which medicine to take if I get a Frost bite?",
+        "How to cure Frost bite?"
+      ],
+      "responses": [
+        "Move to a warm, dry place as soon as possible.",
+        "Gently warm the affected area using warm (not hot) water or body heat.",
+        "Do not rub or massage the area and do not use direct heat like a stove or fire.",
+        "Seek emergency care promptly, as frostbite can cause serious tissue damage."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Heat Exhaustion",
+      "patterns": [
+        "How do you treat Heat Exhaustion?",
+        "what to do if i feel Exhausted due to heat?",
+        "Which medicine to take if I get Exhausted?",
+        "How to cure Heat Exhaustion?"
+      ],
+      "responses": [
+        "Move to a cool or shaded place and rest.",
+        "Sip cool water or an oral rehydration solution if you are able to drink.",
+        "Loosen or remove extra clothing and use cool, wet cloths on the skin.",
+        "Seek urgent medical care if symptoms do not improve quickly, or if there is confusion, fainting, chest pain, or trouble breathing."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Heat Stroke",
+      "patterns": [
+        "How do you treat Heat Stroke?",
+        "what to do if i get a Heat Stroke?",
+        "Which medicine to take if I get Stroke?",
+        "How to cure a Heat Stroke?"
+      ],
+      "responses": [
+        "Heat stroke is an emergency. Call your local emergency number immediately.",
+        "Move the person to a cooler place and remove excess clothing.",
+        "Cool the person with cool water, wet cloths, or a fan while waiting for help.",
+        "Do not give anything to drink if the person is confused or not fully awake."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Insect Bites",
+      "patterns": [
+        "How do you treat a Insect Bite?",
+        "what to do if a insect bites me?",
+        "Which medicine to take if I get bitten by a insect?",
+        "How to cure insect bite?"
+      ],
+      "responses": [
+        "Wash the bite area with soap and water.",
+        "Apply a cold pack wrapped in a cloth to reduce pain and swelling.",
+        "You may use an antihistamine or hydrocortisone cream if safe for you to reduce itching.",
+        "Seek emergency care for trouble breathing, swelling of the face or tongue, or dizziness."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "nose bleed",
+      "patterns": [
+        "How do you treat a bleeding nose?",
+        "what to do if i my nose is bleeding?",
+        "Which medicine to take if I get nose bleed?",
+        "How to cure nose bleeding?"
+      ],
+      "responses": [
+        "Sit upright and lean slightly forward; do not tilt your head back.",
+        "Pinch the soft part of your nose just below the bridge for 10–15 minutes without checking.",
+        "You may apply a cool pack to the nose and cheeks.",
+        "Seek medical care if bleeding lasts more than 20 minutes, is very heavy, or happens often."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Pulled Muscle",
+      "patterns": [
+        "How do you treat a Pulled Muscle?",
+        "what to do if my muscle is pulled?",
+        "Which medicine to take if I got pulled muscle?",
+        "How to cure a pulled muscle?"
+      ],
+      "responses": [
+        "Rest the muscle and avoid activities that cause pain.",
+        "Apply ice wrapped in a cloth for 15–20 minutes several times a day during the first 1–2 days.",
+        "After a couple of days, gentle stretching and warm compresses may help if it does not increase pain.",
+        "See a doctor if there is severe pain, swelling, or you cannot use the muscle."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Rectal bleeding",
+      "patterns": [
+        "How do you treat Rectal Bleeding?",
+        "what to do if i get a Rectal Bleeding?",
+        "Which medicine to take if I get Rectal Bleeding?",
+        "How to cure Rectal Bleeding?"
+      ],
+      "responses": [
+        "Rectal bleeding can be serious and should be evaluated by a healthcare professional.",
+        "If there is a large amount of blood, dizziness, or fainting, seek emergency care immediately.",
+        "Avoid straining during bowel movements and stay hydrated while you arrange medical evaluation."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Sun Burn",
+      "patterns": [
+        "How do you treat Sun Burn?",
+        "what to do if i get a Sun Burn?",
+        "Which medicine to take if I get Sun Burn?",
+        "How to cure a Sun Burn?"
+      ],
+      "responses": [
+        "Move out of the sun and into a cool, shaded area.",
+        "Cool the skin with cool (not ice-cold) baths or compresses.",
+        "Apply gentle moisturizers or aloe vera gel; avoid products with alcohol on damaged skin.",
+        "Seek medical care if there are large blisters, severe pain, or signs of infection."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Testicle Pain",
+      "patterns": [
+        "How do you treat Testicle Pain?",
+        "what to do if i get a Testicle Pain?",
+        "Which medicine to take if I get a Testicle Pain?",
+        "How to cure Testicle Pain?"
+      ],
+      "responses": [
+        "Testicle pain can be urgent, especially if sudden and severe.",
+        "Avoid physical activity and seek prompt medical evaluation.",
+        "Go to emergency care immediately if the pain is sudden, severe, or the testicle is swollen or high in the scrotum."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Vertigo",
+      "patterns": [
+        "How do you treat a Vertigo?",
+        "what to do if i get a Vertigo?",
+        "Which medicine to take if I get Vertigo?",
+        "How to cure a Vertigo?"
+      ],
+      "responses": [
+        "Sit or lie down as soon as you feel dizzy to avoid falling.",
+        "Move slowly when changing position and avoid sudden head movements.",
+        "See a doctor to find the cause, especially if vertigo is new, severe, or comes with headache, weakness, or trouble speaking."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Normal Bleeding",
+      "patterns": [
+        "How do you treat bleeding?",
+        "what to do if i get a Bleeding?",
+        "Which medicine to take if I get bleeding?",
+        "How to cure Bleeding?"
+      ],
+      "responses": [
+        "Apply firm, direct pressure with a clean cloth or bandage over the bleeding area.",
+        "If possible, raise the injured part above the level of the heart.",
+        "Do not remove cloths that are soaked with blood; place new cloths on top.",
+        "Seek emergency care if bleeding is heavy, will not stop, or the person feels dizzy or faint."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Eye Injury",
+      "patterns": [
+        "How do you treat an eye Injury?",
+        "what to do if i get a eye Injury?",
+        "Which medicine to take if I injured my eye?",
+        "How to cure injured eye?"
+      ],
+      "responses": [
+        "Eye injuries can be serious; avoid rubbing or applying pressure to the eye.",
+        "If there is a chemical exposure, rinse the eye with clean water for at least 15 minutes.",
+        "Cover the eye lightly with a clean shield or cloth and seek urgent medical care.",
+        "Do not try to remove objects stuck in the eye yourself."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Chemical Burn",
+      "patterns": [
+        "How do you treat a chemical burn?",
+        "what to do if i get a Chemical Burn?",
+        "Which medicine to take if I get burn due to chemicals?",
+        "How to cure Chemical Burn?"
+      ],
+      "responses": [
+        "Remove any contaminated clothing while protecting yourself.",
+        "Rinse the affected skin with plenty of running water for at least 20 minutes, unless the chemical label says otherwise.",
+        "Do not apply creams or ointments before rinsing thoroughly.",
+        "Seek urgent medical care, especially for large areas, eye involvement, or strong chemicals."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Poison",
+      "patterns": [
+        "How do you treat a Poison?",
+        "what to do if i get Poison?",
+        "Which medicine to take if I am poisoned?",
+        "How to cure Poisoning?"
+      ],
+      "responses": [
+        "Poisoning can be life-threatening. Call your local poison center or emergency number immediately.",
+        "Do not make the person vomit unless told to do so by medical professionals.",
+        "If it is safe, bring the container or label of the substance to the hospital so providers know what was taken."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Teeth",
+      "patterns": [
+        "How do you treat broken Teeth ?",
+        "what to do if my Teeth got broken?",
+        "Which medicine to take if I get broken teeth?",
+        "cure broken teeth?"
+      ],
+      "responses": [
+        "Rinse your mouth gently with warm water.",
+        "If there is bleeding, apply gentle pressure with clean gauze.",
+        "If a whole tooth comes out, hold it by the crown (top), gently rinse it, and place it in milk or saline and seek urgent dental care.",
+        "See a dentist promptly for broken or knocked-out teeth."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "seizure",
+      "patterns": [
+        "How do you treat a seizure?",
+        "what to do if i get a seizure?",
+        "Which medicine to take if I get seizure?",
+        "How to cure seizure?"
+      ],
+      "responses": [
+        "If someone is having a seizure, gently guide them away from danger and place something soft under their head.",
+        "Do not hold them down and do not put anything in their mouth.",
+        "When the seizure stops, place the person on their side if they are breathing.",
+        "Call emergency services if this is a first seizure, the seizure lasts more than a few minutes, repeats, or the person does not wake up."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Head Injury",
+      "patterns": [
+        "How do you treat a head Injury?",
+        "what to do if i get a Head Injury?",
+        "Which medicine to take if I get injured in the head?",
+        "How to cure Head Injury?"
+      ],
+      "responses": [
+        "Head injuries can be serious. Rest and avoid strenuous activity.",
+        "Apply a cold pack wrapped in a cloth to any bumps or bruises.",
+        "Seek urgent medical care if there is loss of consciousness, vomiting, confusion, severe headache, or vision changes."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Fainting",
+      "patterns": [
+        "How do you treat Faint?",
+        "what to do if i feel like Fainting?",
+        "Which medicine to take if I get a Faint?",
+        "How to cure Fainting?"
+      ],
+      "responses": [
+        "If you feel faint, lie down and raise your legs, or sit down with your head between your knees.",
+        "Loosen tight clothing and try to take slow, deep breaths.",
+        "Seek medical care if fainting happens repeatedly, lasts long, or occurs with chest pain, shortness of breath, or confusion."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Headache",
+      "patterns": [
+        "How do you treat a mild Headache?",
+        "what to do if i get a mild Headache?",
+        "Which medicine to take if I have a mild headache?",
+        "How to cure a mild headache?"
+      ],
+      "responses": [
+        "Rest in a quiet, dark room and drink water to stay hydrated.",
+        "You may take over-the-counter pain relievers like acetaminophen or ibuprofen if they are safe for you.",
+        "Seek immediate medical care if your headache is very sudden and severe, comes with fever, stiff neck, confusion, weakness, or vision changes."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Cold",
+      "patterns": [
+        "How do you treat a Cold?",
+        "what to do if i get a mild Cold?",
+        "Which medicine to take if I have a Cold?",
+        "How to cure Cold?"
+      ],
+      "responses": [
+        "Rest and drink plenty of fluids.",
+        "Use saline sprays or steam inhalation to ease congestion.",
+        "Over-the-counter cold medicines may help some symptoms if safe for you; follow package directions.",
+        "See a doctor if symptoms last longer than expected, are very severe, or include trouble breathing or chest pain."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Rash",
+      "patterns": [
+        "How do you treat Rashes?",
+        "what to do if i get a Rash?",
+        "Which medicine to take if I have a Rash?",
+        "How to cure Rash?"
+      ],
+      "responses": [
+        "Keep the area clean and dry and avoid scratching.",
+        "Cool compresses or gentle moisturizers may reduce discomfort.",
+        "Over-the-counter antihistamines or hydrocortisone cream may help mild rashes if safe for you.",
+        "Seek urgent care if the rash spreads quickly, blisters widely, or comes with fever or trouble breathing."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "snake bite",
+      "patterns": [
+        "How do you treat a snake bite?",
+        "what to do if i get a snake bite?",
+        "Which medicine to take if I get a snake bite?",
+        "How to cure snake bite?",
+        "i got bit by a snake"
+      ],
+      "responses": [
+        "Move away from the snake to a safe place.",
+        "Keep the bitten area still and at or slightly below heart level.",
+        "Remove tight clothing or jewelry near the bite.",
+        "Call emergency services immediately; do not cut the wound or try to suck out venom."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "animal bite",
+      "patterns": [
+        "How do you treat a animal bite?",
+        "How do you treat a monkey bite?",
+        "How do you treat a dog bite?",
+        "what to do if i get a animal bite?",
+        "Which medicine to take if I get a monekey bite?",
+        "How to cure dog bite?",
+        "i got bit by a dog"
+      ],
+      "responses": [
+        "Wash the bite gently with soap and running water.",
+        "Apply pressure with a clean cloth to stop bleeding.",
+        "Cover with a clean bandage.",
+        "Seek prompt medical care to check for infection and to assess the need for tetanus or rabies vaccination."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Drowning",
+      "patterns": [
+        "What to do if someone is Drowning?",
+        "what to do if someone drowned?",
+        "What steps to take if i see a drowning person?",
+        "How to help a drowning person?"
+      ],
+      "responses": [
+        "Call emergency services immediately.",
+        "If it is safe, remove the person from the water.",
+        "If the person is not breathing and you are trained, begin CPR and continue until help arrives.",
+        "Do not put yourself in danger while trying to rescue someone."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "CPR",
+      "patterns": [
+        "How to give CPR??",
+        "what to do in a CPR?",
+        "What steps to take in a CPR??",
+        "How to help a drowning person in CPR?"
+      ],
+      "responses": [
+        "CPR should only be done if you have been trained. In general, push hard and fast in the center of the chest at about 100–120 compressions per minute.",
+        "Allow the chest to rise fully between compressions.",
+        "Call emergency services or have someone call while you perform CPR.",
+        "Take a certified first-aid/CPR course to learn the exact steps for adults, children, and infants."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Fracture",
+      "patterns": [
+        "How do you treat a Fracture?",
+        "what to do if i get a Fracture?",
+        "Which medicine to take if I have a Fracture?",
+        "How to cure a Fracture?"
+      ],
+      "responses": [
+        "Immobilize the injured area and avoid moving it.",
+        "Apply a cold pack wrapped in cloth to reduce pain and swelling.",
+        "Do not try to straighten or push back a bone that is out of place.",
+        "Seek emergency medical care as soon as possible."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "cut_small",
+      "patterns": [
+        "I cut my finger",
+        "small cut on my hand",
+        "minor cut",
+        "paper cut",
+        "my finger is bleeding a little"
+      ],
+      "responses": [
+        "Rinse the cut with clean water to remove dirt.",
+        "Wash gently with soap and apply antiseptic ointment.",
+        "Cover with a small sterile bandage.",
+        "Seek medical help if bleeding does not stop or the cut is deep."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "nosebleed",
+      "patterns": [
+        "nosebleed",
+        "my nose is bleeding",
+        "bleeding nose",
+        "how do I stop a nose bleed"
+      ],
+      "responses": [
+        "Sit upright and lean slightly forward; do not tilt your head back.",
+        "Pinch the soft part of your nose just below the bridge for 10–15 minutes without letting go.",
+        "You may place a cool pack on the nose and cheeks.",
+        "Seek medical care if bleeding lasts more than 20 minutes, is very heavy, or keeps coming back."
+      ],
+      "context_set": ""
+    }
+  ]
+}
